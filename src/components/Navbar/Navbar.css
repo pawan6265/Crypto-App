@@ -1,0 +1,95 @@
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+    color: #ddd;
+    border-bottom: 2px solid #3c3c3c;
+
+}
+.navbar.logo{
+    width: max(12vw, 120px);
+}
+.navbar ul{
+    display: flex;
+    list-style: none;
+    gap: 40px;
+}
+.navbar  li{
+    
+    cursor: pointer;
+}
+.navbar li:hover{
+    color: #fff;
+}
+.nav-right{
+    display: flex;
+    align-items: center;
+    gap: max(2vw, 20px);
+}
+.navbar select{
+    padding: 5px 8px;
+    border-radius: 6px;
+    background: transparent;
+    color: #ddd;
+    border: 2px solid white;
+}
+.navbar option{
+    background: #1d152f;
+    color: #ddd;
+}
+.navbar button{
+     display: flex;
+    align-items: center;
+    gap: 10px;
+    font-weight: 500;
+    font-size: 15px;
+    padding: 10px 25px;
+    border-radius: 20px;
+    background: white;
+    color: #393939;
+    border: none;
+    cursor: pointer;
+   
+}
+.navbar button img{
+    width: 13px;
+}
+
+
+/* ...existing code... */
+
+@media (max-width: 700px) {
+    .navbar {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 10px 8px;
+    }
+    .navbar.logo {
+        width: 120px;
+        margin-bottom: 10px;
+    }
+    .navbar ul {
+        flex-direction: column;
+        gap: 18px;
+        width: 100%;
+        padding: 0;
+        margin: 0;
+    }
+    .nav-right {
+        flex-direction: column;
+        gap: 12px;
+        width: 100%;
+        margin-top: 10px;
+    }
+    .navbar select {
+        width: 100%;
+        font-size: 16px;
+    }
+    .navbar button {
+        width: 100%;
+        justify-content: center;
+        font-size: 16px;
+        padding: 10px 0;
+    }
+}

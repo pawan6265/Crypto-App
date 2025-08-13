@@ -1,0 +1,144 @@
+ .home{
+    padding: 0px 10px;
+     /* padding-bottom: 100px;  */
+      background:linear-gradient(#0b004e,#1d152f,#002834);
+    }
+.hero{
+    max-width: 600px;
+     margin: 24px auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap:30px;
+    text-align: center;
+   
+}
+.hero h1{
+    font-size: max(4vw,36px);
+   
+}
+.hero p{
+   line-height: 1.5;;
+    color: #e3e3e3;
+    width: 75%;
+}
+
+.hero form{
+    padding: 8px;
+    display: flex;
+    gap: 10px;
+    justify-content: space-between;
+    align-items: center;
+    width: 40%;
+    background-color: white;
+    border-radius: 5px;
+    font-size: 20px;
+}
+.hero form input{
+    flex: 1;
+    padding-left: 15px;
+    border: none;
+    outline: none;
+    font-size: 16px;
+    
+   
+    
+}
+.hero button{
+    border: none;
+    background: #7927ff;
+    color:white;
+    font-size:16px;
+    padding:10px 30px;
+    border-radius:5px;
+    cursor: pointer;
+}
+.crypto-table{
+     max-width: 800px;
+    margin:  auto;
+   background: linear-gradient(rgba(84,3,255,0.15),rgba(105,2,153,0.15));
+    border-radius: 10px;
+ 
+}
+.table-layout{
+    display: grid;
+    grid-template-columns: 0.5fr 2fr 1fr 1fr 2fr;
+    padding:15px 20px;
+   align-items: center;
+   border-bottom: 1px solid #3c3c3c;
+   cursor: pointer;
+   /* background:linear-gradient(#0b004e,#1d152f,#002834); */
+} 
+.market-cap{
+   text-align: right;
+}
+.table-layout:last-child{
+    border: none;
+}
+.table-layout div{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.table-layout img{
+    width: 30px;
+    height: 30px;
+}
+.table-layout .green{
+    color: #00ff00;
+    text-align: center;
+}
+.table-layout .red{
+    color: #ff0000;
+    text-align: center;
+}
+
+/* ...existing code... */
+
+@media (max-width: 700px) {
+    .home {
+        padding: 0 2vw;
+    }
+    .hero {
+        max-width: 98vw;
+        margin: 16px auto;
+        gap: 18px;
+    }
+    .hero h1 {
+        font-size: 8vw;
+    }
+    .hero p {
+        width: 98vw;
+        font-size: 15px;
+    }
+    .hero form {
+        width: 98vw;
+        max-width: 350px;
+        font-size: 16px;
+        gap: 6px;
+        padding: 6px;
+    }
+    .hero button {
+        padding: 8px 16px;
+        font-size: 15px;
+    }
+    .crypto-table {
+        max-width: 99vw;
+        border-radius: 6px;
+        font-size: 13px;
+        overflow-x: auto;
+    }
+    .table-layout {
+        grid-template-columns: 0.7fr 2.5fr 1.2fr 1.2fr 2fr;
+        padding: 10px 6px;
+        font-size: 13px;
+        min-width: 500px;
+    }
+    .table-layout img {
+        width: 22px;
+        height: 22px;
+    }
+    .market-cap {
+        font-size: 12px;
+    }
+}
